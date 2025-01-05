@@ -10,5 +10,4 @@ To get started with CleanTweet, head over to the [Get started](https://github.co
 
 ## Installation
 
-pip install cleantweet==2.0.2 or on Google Colab !pip install cleantweet==2.0.2
-
+!pip install cleantweet==2.0.2
