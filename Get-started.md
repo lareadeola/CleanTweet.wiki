@@ -12,8 +12,8 @@ Then import the library:
 
 Once you've imported the library, you can have access to its over 100 methods and 6 classes; lets do a simple task of cleaning textual data mined from the X's API:
 
-`data = clt.CleanTweet('sample_text.txt')`
-`data = data.clean()`
+`data = clt.CleanTweet('sample_text.txt')`\
+`data = data.clean()`\
 `print(data)`
 
 
