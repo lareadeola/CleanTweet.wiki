@@ -6,7 +6,7 @@ The second version of the CleanTweet library has 6 new classes: DiagramTweet, Pr
 
 This github wiki will be serving as CleanTweet's documentation home while it's permanent home is being built.
 
-To get started with CleanTweet, head over to the ![Get started]() page, for more in-depth documentation on the various classes, head over to the ![API docs]() page, and for different tutorials and examples head over to the ![Examples]() page.
+To get started with CleanTweet, head over to the ![Get started]() page, for more in-depth documentation on the various classes, head over to the ![API docs]() page, and for different tutorials and examples head over to the ![Examples](https://github.com/laresamdeola/CleanTweet/wiki/Examples#examples) page.
 
 
 
