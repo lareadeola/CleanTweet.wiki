@@ -4,6 +4,8 @@ In this page, more detail will be provided about each of the six classes in the 
 
 ## CleanTweet
 
+This is the main class in the CleanTweet library, currently containing two methods: clean() and show_collocations().
+
 ## DiagramTweet
 
 ## StatsTweet
