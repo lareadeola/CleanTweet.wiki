@@ -62,6 +62,31 @@ The class housing the different methods for creating NLP diagrams/charts for eas
         return: a bar chart of the most frequent words in the document.
 
 ## StatsTweet
+The class containing methods for getting the different textual statistics from a corpus or .txt document.
+
+### Methods
+
+#### show_special_characters(): method to show the special characters in the document
+        return: a list of special characters in the text/document.
+
+#### count_special_characters(): method that returns the count of special characters in the .txt document.
+        return: the amount of special characters in the text
+
+#### count_of_empty_strings(): method to return the amount of empty strings
+        return: a list of empty strings
+
+#### figure_of_speech(): method for splitting the text into the different parts of speech
+        parameters: 
+                   figure_of_speech: the specific type of figure of speech e.g. Nouns, Pronouns etc.
+                   amount: the amount of words whose pos tags you want to see
+        return: a dictionary of words and frequencies for the keys and values respectively
+
+#### amount_of_nouns(): total amount of singular nouns in the text. for plural nouns, change the plural parameter to True.
+        parameters: 
+                   amount: the amount of adjectives you want to view, you can only pass an integer
+                   plural: do you want to use singular or plural nouns? the default is singular and it expects a boolean argument.
+        return: prints out the total number of nouns in the text along with their frequencies; if plural is true does same but for plural nouns.
+
 
 ## PredictionTweet
 
