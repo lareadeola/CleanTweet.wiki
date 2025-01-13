@@ -18,7 +18,7 @@ In this short example, we will be looking at cleaning a body of text mined from 
 
 #### The text document before using cleantweet
 
-## [mini corpus for testing](https://github.com/lareadeola/CleanTweet/blob/main/mini%20corpus%20for%20testing.PNG)
+## ![mini corpus for testing](https://github.com/lareadeola/CleanTweet/blob/main/mini%20corpus%20for%20testing.PNG)
 
 #### Call the clean() method on the object
 
