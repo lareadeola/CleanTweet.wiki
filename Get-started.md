@@ -6,7 +6,7 @@ To get started using CleanTweet, you first need to install it on your IDE, assum
 
 Then import the library:
 
-`import cleantweet as clt`\
+`import cleantweet as clt`
 
 'clt' is the gentleman's agreement on the alias to use with CleanTweet but you're free to use a different alias.
 
