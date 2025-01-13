@@ -16,6 +16,10 @@ In this short example, we will be looking at cleaning a body of text mined from 
 
 `data = clt.CleanTweet('mini corpus for testing')`
 
+#### The text document before using cleantweet
+
+
+
 #### Call the clean() method on the object
 
 `data = data.clean()`
