@@ -40,4 +40,4 @@ You can use the DiagramTweet class to create different diagrams for NLP tasks. T
 `figures = clt.DiagramTweet('mini corpus for testing.txt')`
 `figures.word_cloud()`
 
-The first line creates an instance of the DiagramTweet class and the second line calls the word_cloud() method. To know more about the different [parameters of the word_cloud() method, you can see it's full definition in the [API docs]()
+The first line creates an instance of the DiagramTweet class and the second line calls the word_cloud() method. To know more about the different [parameters of the word_cloud() method, you can see it's full definition in the [API docs](https://github.com/lareadeola/CleanTweet/wiki/API-docs#diagramtweet)
