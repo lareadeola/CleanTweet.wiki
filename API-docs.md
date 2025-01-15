@@ -8,9 +8,9 @@ This is the main class in the CleanTweet library, it is the class for cleaning a
 
 ### Methods
 
-#### clean(): method to clean the text.
+#### clean(tokenize_method: bool = False): method to clean the text.
         parameters: 
-                  tokenize_method: if set to True, it wil sentence tokenize else it will word tokenize. The default is word tokenize.
+                  tokenize_method: if set to True, it will sentence tokenize else it will word tokenize. The default is word tokenize.
         return: the word tokens as a string.
 
 #### show_word_collocations(): method to show the corresponding Word Collocations in the document.
@@ -25,7 +25,8 @@ The class housing the different methods for creating NLP diagrams/charts for eas
 
 ### Methods
 
-#### word_cloud(): method to draw a wordcloud from a text/document.
+#### word_cloud(width: int = 1400, height: int = 800, max_words: int = 100, background_color: str = 'black', *args): method to draw a wordcloud from a 
+        text/document.
 
         parameters:
                     width: the width of the wordcloud, default is 1400px
@@ -35,18 +36,21 @@ The class housing the different methods for creating NLP diagrams/charts for eas
                     args: you can pass any other argument that is expected of the Wordcloud library method; as this method is a wrapper for that.
         return: a wordcloud display image
 
-#### frequency_distribution(): method for showing the frequency distribution (amount of times a particular word occurs) in the text/document.
+#### frequency_distribution(amount: int = 2): method for showing the frequency distribution (amount of times a particular word occurs) in the text/document.
         parameters: 
                    amount: how many words do you want to know their frequency amount? the default is 2. The argument must be an integer and not a float 
                            value.
         return: a frequency distribution image.
 
-#### tabulate(): method for showing the frequency distribution in a tabular format.
+#### tabulate(word_amount: int = 2): method for showing the frequency distribution in a tabular format.
         parameters:
                    word_amount: amount of words whose frequencies you want to see; default is 2.
         return: a horizontal table showing the related words and their corresponding frequencies.
 
-#### bar_chart(): a method for showing the bar chart with the word on the x-axis and their frequencies on the y-axis
+#### bar_chart(amount_of_bars: int = 10, bar_color: str = '#a4b2e2', background_color: str = 'lightgray',
+                  xlabel_name: str = 'Word', ylabel_name: str = 'Frequency', title: str = 'Most Frequent Words',
+                  x_ticks_rotation: int = 90, grid_color: str = '#272727', grid_alpha: float = 0.1): 
+              a method for showing the bar chart with the word on the x-axis and their frequencies on the y-axis
         parameters:
                     amount_of_bars: the amount of bars to show in the bar chart; default value is 10 and maximum is 20. It's advisable to keep it below 
                                     15 for pleasing visual results.
@@ -75,18 +79,77 @@ The class containing methods for getting the different textual statistics from a
 #### count_of_empty_strings(): method to return the amount of empty strings
         return: a list of empty strings
 
-#### figure_of_speech(): method for splitting the text into the different parts of speech
+#### figure_of_speech(figure_of_speech: str, amount: int): method for splitting the text into the different parts of speech
         parameters: 
                    figure_of_speech: the specific type of figure of speech e.g. Nouns, Pronouns etc.
                    amount: the amount of words whose pos tags you want to see
         return: a dictionary of words and frequencies for the keys and values respectively
 
-#### amount_of_nouns(): total amount of singular nouns in the text. for plural nouns, change the plural parameter to True.
+#### amount_of_nouns(self, amount: int, plural: bool = False): total amount of singular nouns in the text. for plural nouns, change the plural parameter to True.
         parameters: 
                    amount: the amount of adjectives you want to view, you can only pass an integer
                    plural: do you want to use singular or plural nouns? the default is singular and it expects a boolean argument.
         return: prints out the total number of nouns in the text along with their frequencies; if plural is true does same but for plural nouns.
 
+#### amount_of_proper_nouns(amount: int, plural: bool = False): method for knowing the amount of proper nouns in the given text object
+        parameters: 
+                   plural: is it a singular or plural pronoun? The default is singular.
+                   amount: how many pronouns do you want to see?
+        return: a dictionary of each pronoun and their frequency
+
+#### amount_of_verbs(amount: int, tense: str = ''): get the amount of verbs in the text. the default values will return the verbs in the base form e.g. run, eat, stand etc.
+        parameters:
+                    amount: the amount of verbs you want to view, you can only pass an integer
+                    tense: this parameter expects a string and will get the verbs in other forms. Here are the allowed arguments: 'past tense', 'gerund' 
+                    or 'present participle', 'past participle', 'non-third person', 'third person' or '3rd person' for past tense verbs e.g. ran, present 
+                    participle verbs e.g. running, past participle verbs e.g. run, non-3rd person singular present verbs e.g. run, and third-person 
+                    singular present verbs e.g. runs
+
+        return: it will print out the verbs and their related frequency in the text.
+
+#### amount_of_articles(amount: int): method for knowing the amount of articles in the text object
+        parameters: 
+                   amount: the amount of articles you want to see
+        return: a dictionary of articles and their corresponding frequencies
+
+#### amount_of_adjectives(amount: int, modifier: str = ''): get the total amount of adjectives in the text
+        parameters: 
+                   amount: the amount of adjectives you want to view, you can only pass an integer
+                   modifier: to view the other types of adjectives, you can pass two string values: 'comparative' e.g. quicker or 'superlative' e.g. 
+                   quickest.
+        return: it will print out the adjectives and their related frequency in the text.
+
+#### amount_of_adverbs(amount: int): method for determining the amount of adverbs in the text object
+        parameters: 
+                   amount: the amount of adverbs you want to see
+        return: a dictionary of the adverbs and their corresponding frequencies
+
+#### amount_of_conjunctions(amount: int = 10): method for determining the amount of conjunctions in the text object
+        parameters: 
+                   amount: the amount of conjunctions you want to see
+        return: a dictionary of the conjunctions and their corresponding frequencies
+
+#### amount_of_pronouns(amount: int, modifier: str = ''): method for determining the amount of pronouns in the text object
+        parameters: 
+                   amount: the amount of pronouns you want to see.
+                   modifier: choose the type of pronoun; pass it as string - 'possessive' or 'POSSESSIVE' or 'pos' or 'POS'. The default is a regular 
+                   pronoun.
+        return: a dictionary of the pronouns and their corresponding frequencies.
+
+#### amount_of_prepositions(amount: int = 10): method for determining the amount of prepositions in the text object
+        parameters: 
+                   amount: the amount of prepositions you want to see.
+        return: a dictionary of the prepositions and their corresponding frequencies.
+
+#### amount_of_cardinal_number(amount: int): amount of cardinal number e.g. one four, 5, 6
+        parameters:
+                   amount: the amount of cardinal numbers you want to view in the text document
+        return: the amount of cardinal numbers in the text as dictionary of cardinal numbers and their corresponding frequencies.
+
+#### amount_of_existential_there(amount: int): if the phrase 'there is' is present in the text
+        parameters:
+                   amount: the amount of existential there in the text document
+        return: the amount of 'there is' in the text as dictionary of cardinal numbers and their corresponding frequencies.
 
 ## PredictionTweet
 
