@@ -151,6 +151,42 @@ The class containing methods for getting the different textual statistics from a
                    amount: the amount of existential there in the text document
         return: the amount of 'there is' in the text as dictionary of cardinal numbers and their corresponding frequencies.
 
+#### amount_of_foreign_word(amount: int): if there are foreign words e.g. foreign language words like french d'accord etc or other foreign language 
+     words.
+        parameters:
+                   amount: the amount of foreign words in the text document
+        return: the amount of foreign words in the text.
+
+#### amount_of_list_item_marker(amount: int): how many list item markers are present in the text e.g. 1., A., i. etc.
+        parameters:
+                   amount: the amount of list markers in the text document
+        return: the amount of list item markers in the text
+
+#### amount_of_modal(amount: int): examples of modals include can, should, will, would etc.
+        parameters:
+                   amount: the amount of modals in the text document.
+        return: the amount of modals present in the text.
+
+#### amount_of_predeterminer(amount: int): predeterminers include all, both, half etc.
+        parameters:
+                   amount: the amount of predeterminers in the text document.
+        return: the amount of predeterminers present in the text.
+
+#### amount_of_possessive_ending(amount: int): possessive endings e.g. 's, ' etc.
+        parameters:
+                   amount: the amount of possessive endings in the text document.
+        return: a dictionary of possessive ending words and their corresponding frequencies in the text.
+
+#### amount_of_particles(amount: int): examples include up, off etc.
+        parameters:
+                   amount: the amount of possessive endings in the text document.
+        return: a dictionary of particle words and their corresponding frequencies in the text.
+
+#### amount_of_symbol(amount: int): this method is similar to the show_special_characters method in the CleanTweet class; it shows the amount of special characters in the text e.g. &, %, &, * etc.
+        parameters:
+                   amount: the amount of symbols in the text document.
+        return: a dictionary of the different symbols and their corresponding frequencies in the text.
+
 ## PredictionTweet
 
 ## SyntheticTweet
