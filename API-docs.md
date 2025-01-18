@@ -47,10 +47,7 @@ The class housing the different methods for creating NLP diagrams/charts for eas
                    word_amount: amount of words whose frequencies you want to see; default is 2.
         return: a horizontal table showing the related words and their corresponding frequencies.
 
-#### bar_chart(amount_of_bars: int = 10, bar_color: str = '#a4b2e2', background_color: str = 'lightgray',
-                  xlabel_name: str = 'Word', ylabel_name: str = 'Frequency', title: str = 'Most Frequent Words',
-                  x_ticks_rotation: int = 90, grid_color: str = '#272727', grid_alpha: float = 0.1): 
-              a method for showing the bar chart with the word on the x-axis and their frequencies on the y-axis
+#### bar_chart(amount_of_bars: int = 10, bar_color: str = '#a4b2e2', background_color: str = 'lightgray', xlabel_name: str = 'Word', ylabel_name: str = 'Frequency', title: str = 'Most Frequent Words', x_ticks_rotation: int = 90, grid_color: str = '#272727', grid_alpha: float = 0.1): a method for showing the bar chart with the word on the x-axis and their frequencies on the y-axis
         parameters:
                     amount_of_bars: the amount of bars to show in the bar chart; default value is 10 and maximum is 20. It's advisable to keep it below 
                                     15 for pleasing visual results.
