@@ -50,10 +50,10 @@ The first line creates an instance of the DiagramTweet class and the second line
 The DiagramTweet class has several methods for creating diagrams that can be used to visualize the textual statistics in your corpus. One of them is the Frequency Distribution chart; this chart shows you how frequent each word appears in your text. Creating a frequency distribution with cleantweet is just two lines of code:
 
 `figures = clt.DiagramTweet('mini corpus for testing.txt')`
-`figures.bar_chart(20, ylabel_name='testing frequency', xlabel_name='testing words')`
+`figures.frequency_distribution(20)`
 
-The first line creates an instance of the DiagramTweet class and the second line calls the bar_chart() method. To know more about the different [parameters of the bar_chart() method, you can see it's full definition in the [API docs](https://github.com/lareadeola/CleanTweet/wiki/API-docs#diagramtweet)
+The first line creates an instance of the DiagramTweet class and the second line calls the frequency_distribution() method. To know more about the different [parameters of the frequency_distribution() method, you can see it's full definition in the [API docs](https://github.com/lareadeola/CleanTweet/wiki/API-docs#diagramtweet)
 
-![Frequency Distribution Bar Chart Example](https://github.com/lareadeola/CleanTweet/blob/main/example%20images/frequency%20distribution%20using%20clt.png)
+![Frequency Distribution Example](https://github.com/lareadeola/CleanTweet/blob/main/example%20images/frequency%20distribution%20using%20clt.png)
 
 
