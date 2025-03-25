@@ -84,7 +84,7 @@ The class containing methods for getting the different textual statistics from a
 
 #### amount_of_nouns(self, amount: int, plural: bool = False): total amount of singular nouns in the text. for plural nouns, change the plural parameter to True.
         parameters: 
-                   amount: the amount of adjectives you want to view, you can only pass an integer
+                   amount: the amount of nouns you want to view, you can only pass an integer
                    plural: do you want to use singular or plural nouns? the default is singular and it expects a boolean argument.
         return: prints out the total number of nouns in the text along with their frequencies; if plural is true does same but for plural nouns.
 
