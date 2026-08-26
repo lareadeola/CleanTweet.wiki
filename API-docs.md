@@ -26,7 +26,7 @@ The class housing the different methods for creating NLP diagrams/charts for eas
 ### Methods
 
 #### word_cloud(width: int = 1400, height: int = 800, max_words: int = 100, background_color: str = 'black', *args): method to draw a wordcloud from a 
-        text/document.
+####        text/document.
 
         parameters:
                     width: the width of the wordcloud, default is 1400px
